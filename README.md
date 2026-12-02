@@ -19,13 +19,13 @@ M.S. Human-Computer Interaction, Rochester Institute of Technology
 
 | Project | What it shows |
 |---|---|
-| **Where History Lives** | In a pre-registered simulation, learned connections kept 100% of a system's history after all activity was reset. |
+| **Where History Lives** | In a simulation with predictions written down in advance, learned connections kept 100% of a system's history after all activity was reset. |
 | **Resistance Without Influence** | In a model tissue, grafts with older hidden memory were absorbed about 35% more slowly, but were no better at converting their host. |
 | **Learn Alone, Store Together** | Cells learn locally, but storing the change needs coupling in a window after the stimulus. |
 | **Same Movement, Different Past** | BCI hackathon: built an ECoG gesture decoder (93.3%) and showed the resting cortex keeps a coarse trace of the last movement. |
-| **What Carries Over** | A pre-registered ECoG pipeline separating kinematics, movement history and brain state across 8 participants. |
+| **What Carries Over** | An ECoG pipeline with a pre-specified analysis plan, separating kinematics, movement history and brain state across 8 participants. |
 | **AIDAPT** | HCI thesis project on adaptive emergency guidance. Details available on request. |
 
 #### Tools
 
-Python (NumPy, SciPy, scikit-learn, Matplotlib) · MATLAB · R · Arduino · EEG, EMG and ECoG signal processing · ODE and stochastic modeling · pre-registration
+Python (NumPy, SciPy, scikit-learn, Matplotlib) · MATLAB · R · Arduino · EEG, EMG and ECoG signal processing · ODE and stochastic modeling · pre-specified analysis plans
