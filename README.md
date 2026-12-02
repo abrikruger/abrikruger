@@ -24,6 +24,7 @@ M.S. Human-Computer Interaction, Rochester Institute of Technology
 | **Learn Alone, Store Together** | Cells learn locally, but storing the change needs coupling in a window after the stimulus. |
 | **Same Movement, Different Past** | BCI hackathon: built an ECoG gesture decoder (93.3%) and showed the resting cortex keeps a coarse trace of the last movement. |
 | **What Carries Over** | An ECoG pipeline with a pre-specified analysis plan, separating kinematics, movement history and brain state across 8 participants. |
+| **[Obstacle Detector](https://github.com/abrikruger/microbit-obstacle-detector)** | Handheld micro:bit prototype for visually impaired users; user testing showed how scanning motion changes what the sensor detects. |
 | **AIDAPT** | HCI thesis project on adaptive emergency guidance. Details available on request. |
 
 #### Tools
